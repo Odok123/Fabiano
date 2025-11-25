@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - TechFix Pro</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/services.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>TechFix Pro</h1>
+                <p>Device Repair Specialists</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="contact.html" class="btn primary">Get Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Repair Services</h1>
+                <p>Professional device repair services with warranty</p>
+            </div>
+        </section>
+
+        <section class="services-detail">
+            <div class="container">
+                <div class="service-categories">
+                    <button class="category-btn active" data-category="all">All Services</button>
+                    <button class="category-btn" data-category="phones">Phones</button>
+                    <button class="category-btn" data-category="laptops">Laptops</button>
+                    <button class="category-btn" data-category="consoles">Consoles</button>
+                    <button class="category-btn" data-category="tablets">Tablets</button>
+                </div>
+
+                <div class="services-container">
+                    <!-- Phone Services -->
+                    <div class="service-category active" id="phones">
+                        <h2>Smartphone Repair</h2>
+                        <div class="service-items">
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Screen Replacement</h3>
+                                    <span class="price">From $79</span>
+                                </div>
+                                <p>Cracked screen? We replace screens for all iPhone, Samsung, and other smartphone models with high-quality parts.</p>
+                                <ul class="service-features">
+                                    <li>30-minute replacement</li>
+                                    <li>OEM-quality screens</li>
+                                    <li>12-month warranty</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Screen Replacement">Book Now</button>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Battery Replacement</h3>
+                                    <span class="price">From $49</span>
+                                </div>
+                                <p>Is your battery draining fast? We replace batteries with genuine parts to restore your phone's battery life.</p>
+                                <ul class="service-features">
+                                    <li>20-minute service</li>
+                                    <li>Genuine batteries</li>
+                                    <li>Performance guarantee</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Battery Replacement">Book Now</button>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Water Damage Repair</h3>
+                                    <span class="price">From $99</span>
+                                </div>
+                                <p>Accidental water exposure? Our specialized cleaning and component replacement can save your device.</p>
+                                <ul class="service-features">
+                                    <li>Free diagnostic</li>
+                                    <li>Ultrasonic cleaning</li>
+                                    <li>Component-level repair</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Water Damage Repair">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Services -->
+                    <div class="service-category" id="laptops">
+                        <h2>Laptop Repair</h2>
+                        <div class="service-items">
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Screen Repair</h3>
+                                    <span class="price">From $129</span>
+                                </div>
+                                <p>Broken laptop screen? We replace screens for all major brands including Dell, HP, Lenovo, and MacBook.</p>
+                                <ul class="service-features">
+                                    <li>1-hour service</li>
+                                    <li>High-resolution panels</li>
+                                    <li>Color calibration</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Laptop Screen Repair">Book Now</button>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Hardware Upgrade</h3>
+                                    <span class="price">From $89</span>
+                                </div>
+                                <p>Boost your laptop's performance with SSD upgrades, RAM increases, and other hardware improvements.</p>
+                                <ul class="service-features">
+                                    <li>SSD installation</li>
+                                    <li>RAM upgrades</li>
+                                    <li>Data transfer included</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Hardware Upgrade">Book Now</button>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Motherboard Repair</h3>
+                                    <span class="price">From $199</span>
+                                </div>
+                                <p>Complex motherboard issues? Our technicians perform component-level repairs to save you money.</p>
+                                <ul class="service-features">
+                                    <li>Free diagnostic</li>
+                                    <li>Component replacement</li>
+                                    <li>Data recovery option</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Motherboard Repair">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Console Services -->
+                    <div class="service-category" id="consoles">
+                        <h2>Gaming Console Repair</h2>
+                        <div class="service-items">
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>HDMI Port Repair</h3>
+                                    <span class="price">From $79</span>
+                                </div>
+                                <p>No video output? We repair and replace HDMI ports for PS4, PS5, Xbox Series X/S, and Nintendo Switch.</p>
+                                <ul class="service-features">
+                                    <li>Same-day service</li>
+                                    <li>High-quality ports</li>
+                                    <li>Signal testing</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="HDMI Port Repair">Book Now</button>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Disc Drive Repair</h3>
+                                    <span class="price">From $69</span>
+                                </div>
+                                <p>Disc reading issues? We clean, repair, or replace disc drives to get your games running smoothly.</p>
+                                <ul class="service-features">
+                                    <li>Laser cleaning</li>
+                                    <li>Drive replacement</li>
+                                    <li>Game testing</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Disc Drive Repair">Book Now</button>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-header">
+                                    <h3>Overheating Fix</h3>
+                                    <span class="price">From $59</span>
+                                </div>
+                                <p>Console shutting down from heat? We replace thermal paste and clean internal components.</p>
+                                <ul class="service-features">
+                                    <li>Thermal paste replacement</li>
+                                    <li>Fan cleaning</li>
+                                    <li>Temperature testing</li>
+                                </ul>
+                                <button class="btn primary book-service" data-service="Overheating Fix">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Table -->
+        <section class="pricing-table">
+            <div class="container">
+                <h2>Service Pricing</h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Basic Repair</h3>
+                        <div class="price">$49-99</div>
+                        <ul>
+                            <li>Screen replacements</li>
+                            <li>Battery changes</li>
+                            <li>Software issues</li>
+                            <li>6-month warranty</li>
+                        </ul>
+                        <a href="contact.html" class="btn primary">Get Quote</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3>Standard Repair</h3>
+                        <div class="price">$99-199</div>
+                        <ul>
+                            <li>Water damage repair</li>
+                            <li>Hardware upgrades</li>
+                            <li>Component repair</li>
+                            <li>12-month warranty</li>
+                        </ul>
+                        <a href="contact.html" class="btn primary">Get Quote</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Advanced Repair</h3>
+                        <div class="price">$199+</div>
+                        <ul>
+                            <li>Motherboard repair</li>
+                            <li>Data recovery</li>
+                            <li>Complex diagnostics</li>
+                            <li>24-month warranty</li>
+                        </ul>
+                        <a href="contact.html" class="btn primary">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TechFix Pro</h3>
+                    <p>Your trusted partner for all device repairs since 2018.</p>
+                    <div class="contact-info">
+                        <p>📞 (555) 123-4567</p>
+                        <p>✉️ info@techfixpro.com</p>
+                        <p>📍 123 Tech Street, Digital City</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#phones">Phone Repair</a></li>
+                        <li><a href="services.html#laptops">Laptop Repair</a></li>
+                        <li><a href="services.html#consoles">Console Repair</a></li>
+                        <li><a href="services.html#tablets">Tablet Repair</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><span class="icon">📘</span></a>
+                        <a href="#" aria-label="Twitter"><span class="icon">🐦</span></a>
+                        <a href="#" aria-label="Instagram"><span class="icon">📷</span></a>
+                        <a href="#" aria-label="LinkedIn"><span class="icon">💼</span></a>
+                    </div>
+                    <div class="business-hours">
+                        <h5>Business Hours</h5>
+                        <p>Mon-Fri: 8am-8pm</p>
+                        <p>Sat-Sun: 9am-6pm</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechFix Pro. Developed by [Your Name]</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
